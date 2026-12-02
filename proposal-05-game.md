@@ -22,7 +22,7 @@
 - **Documentation:** https://objetos.github.io/p5.quadrille.js/
 - **Community Support:** Official Github repository with code examples. Actively being updated.
 
-##Chosen Library##
+##Chosen Library
 The Library that I will choose for my assignment is p5.play. As I was playing the games in p5.play, some were puzzle games which I enjoyed playing. p5play helps me develop the gameplay for my project, which is a roguelite inspired by the game vampire survivors. It will include sprites, movement, animations which are important when creating a bullet heaven/hell game.
 
 ##Project Description
@@ -31,6 +31,7 @@ The game is directly inspired by the roguelite Vampire Survivors, a bullet heave
 <div align="center">
 <img src=vampire-survivors.png" width="300">
 <img src=ballxpit.png" width="300">
+</div>
 
 
 ##Visuals
